@@ -1,0 +1,118 @@
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  background: #3d3d3d;
+  color: #f2f2f2;
+}
+
+.wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  min-height: 100vh;
+  align-items: center;
+}
+
+.content {
+  max-width: 720px;
+  width: 100%;
+}
+
+.intro {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  margin-bottom: 48px;
+}
+
+.avatar {
+  width: 180px;
+  height: 180px;
+  border-radius: 14px;
+  object-fit: cover;
+  border: 2px solid rgba(255,255,255,0.15);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.intro-text h1 {
+  font-size: 58px;
+  margin: 0;
+}
+
+.role {
+  font-size: 22px;
+  font-weight: 300;
+  margin-bottom: 24px;
+  color: #dddddd;
+}
+
+.email-card {
+  display: flex;
+  align-items: center;
+  background: #4a4a4a;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: 1px solid #444;
+  width: fit-content;
+}
+
+.email-text {
+  font-family: monospace;
+  margin-right: 12px;
+  color: #ccc;
+}
+
+.copy-btn {
+  background: none;
+  border: none;
+  color: #aaa;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.copy-btn:hover {
+  color: #fff;
+}
+
+.about p {
+  font-size: 18px;
+  line-height: 1.75;
+  margin-bottom: 24px;
+}
+
+.about a {
+  text-decoration: underline;
+  color: #fff;
+}
+
+.updated {
+  font-size: 14px;
+  color: #888;
+  margin-top: 40px;
+}
+
+.animate {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.6s ease;
+}
+
+.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  .intro {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .intro-text h1 {
+    font-size: 36px;
+  }
+
+  .role {
+    font-size: 18px;
+  }
+}
